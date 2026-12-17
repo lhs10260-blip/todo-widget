@@ -2,7 +2,7 @@
   "name": "얀솔 To do list",
   "icon": "checklist",
   "color": "rgba(240, 174, 0, 1)",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "runInApp": true,
   "intentInputTypes": []
 }

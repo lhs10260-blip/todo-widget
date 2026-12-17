@@ -34,6 +34,7 @@ function ListWidget() {
           <Link url={open}>
             <HStack spacing={3} frame={{maxWidth:"infinity",alignment:"leading"}}>
               <Text font={small ? 12 : 13} lineLimit={1}
+                fontWeight={row.star ? "bold" : "regular"}
                 foregroundStyle={row.rank ? "secondaryLabel" : "label"}
                 strikethrough={row.rank ? "gray" : undefined}
                 frame={{maxWidth:"infinity",alignment:"leading"}}>{row.text}</Text>
