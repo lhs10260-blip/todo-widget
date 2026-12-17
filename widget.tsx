@@ -27,9 +27,9 @@ function ListWidget() {
       {rows.map(({row,topic}) => (
         <HStack spacing={2} frame={{height}}>
           <Button buttonStyle="plain" intent={YansolChange({id:row.id,field:"done",value:!row.rank})}>
-            <Image systemName={row.rank ? "checkmark.circle.fill" : "circle"}
+            <Image systemName={row.rank ? "checkmark.square.fill" : "square"}
               foregroundStyle={row.rank ? "secondaryLabel" : "tertiaryLabel"}
-              font={small ? 15 : 16} frame={{width:small ? 19 : 23,height}} />
+              font={small ? 11 : 12} frame={{width:small ? 19 : 23,height}} />
           </Button>
           <Link url={open}>
             <HStack spacing={3} frame={{maxWidth:"infinity",alignment:"leading"}}>
